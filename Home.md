@@ -1,4 +1,5 @@
-=<img align="right" src="http://asset-1.java.net/attachments/images/project/javamoney.png?20121214.f926c51"/>  <br/>JSR 354 - Currency and Money<br/><br/><br/>
+=<img align="right" src="http://asset-1.java.net/attachments/images/project/javamoney.png?20121214.f926c51"/>  <br/>
+<h2>JSR 354 - Currency and Money</h2>
 <font><h3>Latest News</h3>
 <ul>
 <li>The JSR is final.</li>
